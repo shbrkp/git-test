@@ -8,6 +8,6 @@ public class GitController {
 
     @GetMapping("/api/test")
     public String test(){
-        return "Welcome to oaatty";
+        return "Welcome to Mysore";
     }
 }
